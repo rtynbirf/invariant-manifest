@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/invariant-manifest"><img src="banner.png" width="100%" alt="invariant-manifest — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/invariant-manifest@main/repo-muse.svg" width="100%" alt="Муза invariant-manifest: мастерская КУЗНЯ ПОЛИМАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 1180 | 31 | 179 | 2026-11-30 | 1 |
+| 1180 | 31 | 180 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# invariant-manifest
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/invariant-manifest"><img src="banner.png" width="100%" alt="invariant-manifest — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # invariant-manifest
 
