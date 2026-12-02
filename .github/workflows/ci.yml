@@ -6,7 +6,7 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    - cron: "17 5 * * *"  # ежедневно: инвариант обязан держаться
+    - cron: "44 6 * * *"  # ежедневно: инвариант обязан держаться
   workflow_dispatch: {}
 
 permissions:

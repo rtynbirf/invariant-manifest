@@ -9,8 +9,8 @@ jobs:
   takt:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # был v4 — канон М-28
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # был v7 — канон М-28
         with:
           python-version: "3.12"
       - name: ЯДРО · такт целиком
@@ -19,7 +19,7 @@ jobs:
         run: python3 scripts/invariant_automaton_v024.py
       - name: ПЕЧАТЬ · сверка артефакта с якорем
         run: sha256sum -c artifacts/INVARIANT_v0.2.3_FORK3_PACKAGE.zip.sha256
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # был v4 — канон М-28
         with:
           name: tapes
           path: data/
